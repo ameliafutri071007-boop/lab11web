@@ -146,7 +146,8 @@ Lab10Web/
 ```
 
 ![Gambar 1. Struktur direktori project Lab10Web setelah penambahan fitur autentikasi]
-! [struktur](ss/struktur.png)
+
+![struktur](ss/struktur.png)
 *Gambar 1. Struktur direktori project Lab10Web setelah penambahan fitur autentikasi*
 
 ### Langkah 2 — Menyiapkan database (tabel users)
@@ -176,7 +177,8 @@ DESCRIBE users;
 Struktur akhir minimum: `id` (primary key), `nama`, `email` (unique), `password_hash` (varchar 255), `role` (varchar 20).
 
 ![Gambar 2. Struktur tabel users di phpMyAdmin setelah ALTER TABLE]
-! [tabel](ss/tabel.png)
+
+![tabel](ss/tabel.png)
 *Gambar 2. Struktur tabel users di phpMyAdmin setelah ALTER TABLE*
 
 ### Langkah 3 — Memperluas class Database
@@ -388,12 +390,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 ```
 
 ![Gambar 3. Halaman registrasi (/auth/register)]
-! [registrasi](ss/registrasi.png)
+
+![registrasi](ss/registrasi.png)
 
 *Gambar 3. Halaman registrasi (/auth/register)*
 
 ![Gambar 5. Kolom password_hash di phpMyAdmin berisi hash (diawali $2y$), bukan password asli]
-! [pw](ss/regis2.png)
+
+![pw](ss/regis2.png)
 *Gambar 5. Kolom password_hash di phpMyAdmin berisi hash (diawali $2y$), bukan password asli*
 
 ### Langkah 7 — Membuat modul login
@@ -453,7 +457,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 *Gambar 6. Halaman login (/auth/login)*
 
 ![Gambar 7. Login dengan password salah menampilkan pesan umum]
-! [ss](ss/salah.png)
+
+![ss](ss/salah.png)
 
 *Gambar 7. Login dengan password salah menampilkan pesan umum*
 
@@ -497,7 +502,8 @@ exit;
 > **Catatan:** Pada latihan dasar logout memakai route biasa (GET). Pada aplikasi produksi, operasi yang mengubah state sebaiknya memakai POST dengan token CSRF.
 
 ![Gambar 8. Dashboard setelah login berhasil]
-! [berhasil](ss/berhasil.png)
+
+![berhasil](ss/berhasil.png)
 *Gambar 8. Dashboard setelah login berhasil*
 
 
